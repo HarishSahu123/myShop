@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/E-commerce-Backend/auth-service/auth-service/pom.xml" />
+        <option value="$PROJECT_DIR$/E-commerce-Backend/user-servcie/pom.xml" />
+        <option value="$PROJECT_DIR$/E-commerce-Backend/order-servcie/pom.xml" />
+        <option value="$PROJECT_DIR$/E-commerce-Backend/payment-servcie/pom.xml" />
+        <option value="$PROJECT_DIR$/E-commerce-Backend/product-service/product-service/pom.xml" />
+        <option value="$PROJECT_DIR$/E-commerce-Backend/shipping-servcie/pom.xml" />
+        <option value="$PROJECT_DIR$/E-commerce-Backend/favourite-servcie/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
